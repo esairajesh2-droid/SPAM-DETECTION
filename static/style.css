@@ -1,0 +1,384 @@
+/* ---------------- GENERAL ---------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    font-family: 'Segoe UI', sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #312e81
+    );
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 25px;
+
+    color: white;
+
+}
+
+
+/* ---------------- MAIN CONTAINER ---------------- */
+
+.container {
+
+    width: 100%;
+
+    max-width: 650px;
+
+}
+
+
+/* ---------------- HEADER ---------------- */
+
+.header {
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+}
+
+
+.icon {
+
+    font-size: 45px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.header h1 {
+
+    font-size: 34px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.header p {
+
+    color: #cbd5e1;
+
+    line-height: 1.6;
+
+    font-size: 15px;
+
+}
+
+
+/* ---------------- CARD ---------------- */
+
+.card {
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 18px;
+
+    padding: 30px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+
+}
+
+
+.card label {
+
+    display: block;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    margin-bottom: 12px;
+
+}
+
+
+/* ---------------- TEXTAREA ---------------- */
+
+textarea {
+
+    width: 100%;
+
+    height: 160px;
+
+    padding: 16px;
+
+    resize: vertical;
+
+    border-radius: 12px;
+
+    border: 1px solid #475569;
+
+    outline: none;
+
+    background: #0f172a;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-family: inherit;
+
+}
+
+
+textarea:focus {
+
+    border-color: #818cf8;
+
+    box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.15);
+
+}
+
+
+textarea::placeholder {
+
+    color: #94a3b8;
+
+}
+
+
+/* ---------------- CHARACTER COUNT ---------------- */
+
+.char-count {
+
+    text-align: right;
+
+    color: #94a3b8;
+
+    font-size: 12px;
+
+    margin-top: 8px;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* ---------------- BUTTONS ---------------- */
+
+button {
+
+    padding: 13px 20px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+#checkBtn {
+
+    width: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #6366f1,
+        #8b5cf6
+    );
+
+    color: white;
+
+    margin-bottom: 12px;
+
+}
+
+
+#checkBtn:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 20px rgba(99, 102, 241, 0.4);
+
+}
+
+
+#checkBtn:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+}
+
+
+#clearBtn {
+
+    width: 100%;
+
+    background: #334155;
+
+    color: white;
+
+}
+
+
+#clearBtn:hover {
+
+    background: #475569;
+
+}
+
+
+/* ---------------- LOADING ---------------- */
+
+.loading {
+
+    text-align: center;
+
+    margin-top: 20px;
+
+    color: #c4b5fd;
+
+}
+
+
+/* ---------------- RESULT ---------------- */
+
+.result {
+
+    margin-top: 25px;
+
+    padding: 22px;
+
+    border-radius: 12px;
+
+    text-align: center;
+
+}
+
+
+.result h2 {
+
+    font-size: 25px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.result p {
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+}
+
+
+.spam {
+
+    background: rgba(239, 68, 68, 0.15);
+
+    border: 1px solid #ef4444;
+
+    color: #fca5a5;
+
+}
+
+
+.ham {
+
+    background: rgba(34, 197, 94, 0.15);
+
+    border: 1px solid #22c55e;
+
+    color: #86efac;
+
+}
+
+
+/* ---------------- ERROR ---------------- */
+
+.error {
+
+    color: #fca5a5;
+
+    background: rgba(239, 68, 68, 0.15);
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    margin-top: 15px;
+
+    text-align: center;
+
+}
+
+
+/* ---------------- UTILITIES ---------------- */
+
+.hidden {
+
+    display: none;
+
+}
+
+
+/* ---------------- FOOTER ---------------- */
+
+.footer {
+
+    text-align: center;
+
+    margin-top: 25px;
+
+    color: #94a3b8;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+}
+
+
+/* ---------------- RESPONSIVE DESIGN ---------------- */
+
+@media (max-width: 600px) {
+
+    .header h1 {
+
+        font-size: 27px;
+
+    }
+
+    .card {
+
+        padding: 22px;
+
+    }
+
+}

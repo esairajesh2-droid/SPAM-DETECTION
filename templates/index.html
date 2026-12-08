@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SMS Spam Detector</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+
+            <div class="icon">✉</div>
+
+            <h1>SMS Spam Detector</h1>
+
+            <p>
+                Protect yourself from unwanted messages.
+                Check whether an SMS is Spam or Ham using Machine Learning.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <label for="message">Enter Your SMS Message</label>
+
+            <textarea
+                id="message"
+                placeholder="Paste your SMS message here..."
+                maxlength="5000"
+            ></textarea>
+
+            <div class="char-count">
+                <span id="count">0</span> / 5000 characters
+            </div>
+
+
+            <button id="checkBtn" onclick="checkMessage()">
+
+                Check Message
+
+            </button>
+
+            <button id="clearBtn" onclick="clearMessage()">
+
+                Clear
+
+            </button>
+
+
+            <div id="loading" class="loading hidden">
+
+                Analyzing your message...
+
+            </div>
+
+
+            <div id="result" class="result hidden">
+
+                <h2 id="resultTitle"></h2>
+
+                <p id="resultDescription"></p>
+
+            </div>
+
+
+            <div id="error" class="error hidden" role="alert"></div>
+
+        </div>
+
+
+        <div class="footer">
+
+            <p>Powered by NLP &amp; Machine Learning</p>
+
+            <p>TF-IDF + Linear Support Vector Classifier</p>
+
+        </div>
+
+    </div>
+
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
